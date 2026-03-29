@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="VenteExpress — Votre destination premium pour les accessoires tech. Découvrez nos coques, écouteurs, montres connectées et bien plus à prix imbattables.">
+    <meta name="keywords" content="accessoires tech, e-commerce, coques, écouteurs, montres, informatique, VenteExpress">
+    <meta property="og:title" content="VenteExpress — Accessoires Tech Premium">
+    <meta property="og:description" content="Découvrez une sélection premium d'accessoires tech. Livraison rapide, prix imbattables.">
+    <meta property="og:type" content="website">
+    <title>VenteExpress — Accessoires Tech Premium</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>">
+</head>
+<body>
+
+    <!-- ========== NAVBAR ========== -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <a href="#" class="navbar-logo" id="logo">
+                <span class="logo-icon">⚡</span>
+                <span class="logo-text">VenteExpress</span>
+            </a>
+
+            <div class="navbar-links" id="navLinks">
+                <a href="#accueil" class="active">Accueil</a>
+                <a href="#categories">Catégories</a>
+                <a href="#produits">Produits</a>
+                <a href="#promotions">Promotions</a>
+                <a href="#contact">Contact</a>
+            </div>
+
+            <div class="navbar-actions">
+                <div class="navbar-search" id="searchBar">
+                    <span class="search-icon">🔍</span>
+                    <input type="text" placeholder="Rechercher..." id="searchInput" autocomplete="off">
+                </div>
+                <button class="cart-btn" id="cartBtn" aria-label="Ouvrir le panier">
+                    🛒
+                    <span class="cart-badge" id="cartBadge">0</span>
+                </button>
+                <button class="menu-toggle" id="menuToggle" aria-label="Menu de navigation">
+                    ☰
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ========== HERO SECTION ========== -->
+    <section class="hero" id="accueil">
+        <div class="hero-bg">
+            <div class="grid-overlay"></div>
+            <div class="floating-shapes">
+                <div class="floating-shape"></div>
+                <div class="floating-shape"></div>
+                <div class="floating-shape"></div>
+            </div>
+        </div>
+
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <span class="pulse-dot"></span>
+                    Nouveautés disponibles
+                </div>
+                <h1 class="hero-title">
+                    Accessoires Tech<br>
+                    <span class="highlight">de Qualité Premium</span>
+                </h1>
+                <p class="hero-description">
+                    Découvrez notre collection exclusive d'accessoires technologiques. 
+                    Des produits soigneusement sélectionnés pour sublimer votre quotidien digital.
+                </p>
+                <div class="hero-actions">
+                    <a href="#produits" class="btn btn-primary">
+                        🛍️ Explorer la Boutique
+                    </a>
+                    <a href="#categories" class="btn btn-secondary">
+                        Voir les Catégories
+                    </a>
+                </div>
+                <div class="hero-stats">
+                    <div class="hero-stat">
+                        <div class="stat-number">500+</div>
+                        <div class="stat-label">Produits</div>
+                    </div>
+                    <div class="hero-stat">
+                        <div class="stat-number">12K+</div>
+                        <div class="stat-label">Clients</div>
+                    </div>
+                    <div class="hero-stat">
+                        <div class="stat-number">4.9★</div>
+                        <div class="stat-label">Avis</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-visual">
+                <div class="hero-card">
+                    <span class="hero-card-badge">-30%</span>
+                    <div class="hero-card-image">🎧</div>
+                    <div class="hero-card-content">
+                        <h3>Écouteurs Pro Max</h3>
+                        <div class="price">
+                            69,99€ <span class="old-price">99,99€</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hero-float-card">
+                    <span class="float-icon">🚀</span>
+                    <div class="float-text">
+                        <strong>Livraison Express</strong>
+                        <span>24-48h partout</span>
+                    </div>
+                </div>
+
+                <div class="hero-float-card">
+                    <span class="float-icon">⭐</span>
+                    <div class="float-text">
+                        <strong>+200 avis 5★</strong>
+                        <span>Ce mois-ci</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== FEATURES / TRUST ========== -->
+    <section class="section" id="features">
+        <div class="container">
+            <div class="features-grid">
+                <div class="feature-card reveal">
+                    <div class="feature-icon">🚚</div>
+                    <h3 class="feature-title">Livraison Gratuite</h3>
+                    <p class="feature-desc">Livraison offerte dès 49€ d'achat partout en France métropolitaine.</p>
+                </div>
+                <div class="feature-card reveal reveal-delay-1">
+                    <div class="feature-icon">🔒</div>
+                    <h3 class="feature-title">Paiement Sécurisé</h3>
+                    <p class="feature-desc">Transactions cryptées SSL. Carte bancaire, PayPal et Apple Pay acceptés.</p>
+                </div>
+                <div class="feature-card reveal reveal-delay-2">
+                    <div class="feature-icon">↩️</div>
+                    <h3 class="feature-title">Retour sous 30j</h3>
+                    <p class="feature-desc">Satisfait ou remboursé. Retours gratuits sous 30 jours.</p>
+                </div>
+                <div class="feature-card reveal reveal-delay-3">
+                    <div class="feature-icon">💬</div>
+                    <h3 class="feature-title">Support 24/7</h3>
+                    <p class="feature-desc">Notre équipe est disponible à tout moment pour vous accompagner.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== CATEGORIES ========== -->
+    <section class="section" id="categories">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2 class="section-title">Nos Catégories</h2>
+                <p class="section-subtitle">Explorez nos univers et trouvez l'accessoire parfait pour chaque besoin.</p>
+            </div>
+            <div class="categories-grid" id="categoriesGrid">
+                <!-- Rendered by JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== PRODUCTS ========== -->
+    <section class="section" id="produits">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2 class="section-title">Nos Produits</h2>
+                <p class="section-subtitle">Une sélection premium pensée pour les amateurs de technologie.</p>
+            </div>
+
+            <div class="products-toolbar reveal">
+                <div class="filter-tabs" id="filterTabs">
+                    <button class="filter-tab active" data-category="all">Tous</button>
+                    <!-- Rendered by JS -->
+                </div>
+                <select class="sort-select" id="sortSelect">
+                    <option value="default">Trier par</option>
+                    <option value="price-asc">Prix croissant</option>
+                    <option value="price-desc">Prix décroissant</option>
+                    <option value="name">Nom A-Z</option>
+                    <option value="rating">Meilleures notes</option>
+                </select>
+            </div>
+
+            <div class="products-grid" id="productsGrid">
+                <!-- Rendered by JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== PROMOTIONS ========== -->
+    <section class="section" id="promotions">
+        <div class="container">
+            <div class="promo-banner reveal">
+                <h2 class="promo-title">🔥 Vente Flash — Jusqu'à -50%</h2>
+                <p class="promo-text">Offre limitée sur une sélection d'accessoires premium. Ne manquez pas cette opportunité !</p>
+                
+                <div class="countdown" id="countdown">
+                    <div class="countdown-item">
+                        <span class="countdown-number" id="countDays">00</span>
+                        <span class="countdown-label">Jours</span>
+                    </div>
+                    <span class="countdown-separator">:</span>
+                    <div class="countdown-item">
+                        <span class="countdown-number" id="countHours">00</span>
+                        <span class="countdown-label">Heures</span>
+                    </div>
+                    <span class="countdown-separator">:</span>
+                    <div class="countdown-item">
+                        <span class="countdown-number" id="countMinutes">00</span>
+                        <span class="countdown-label">Minutes</span>
+                    </div>
+                    <span class="countdown-separator">:</span>
+                    <div class="countdown-item">
+                        <span class="countdown-number" id="countSeconds">00</span>
+                        <span class="countdown-label">Secondes</span>
+                    </div>
+                </div>
+
+                <a href="#produits" class="btn btn-primary">
+                    🛍️ Profiter de l'Offre
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== NEWSLETTER ========== -->
+    <section class="section" id="newsletter">
+        <div class="container">
+            <div class="newsletter reveal">
+                <h2 class="newsletter-title">📬 Restez Connecté</h2>
+                <p class="newsletter-text">Inscrivez-vous pour recevoir nos offres exclusives et nouveautés en avant-première.</p>
+                <form class="newsletter-form" id="newsletterForm">
+                    <input type="email" placeholder="Votre adresse email..." required id="newsletterEmail">
+                    <button type="submit" class="btn btn-primary">S'inscrire</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== CONTACT ========== -->
+    <section class="section" id="contact">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2 class="section-title">Contactez-nous</h2>
+                <p class="section-subtitle">Une question ? Notre équipe est là pour vous aider.</p>
+            </div>
+
+            <div class="contact-grid">
+                <div class="contact-info reveal">
+                    <div class="contact-info-card">
+                        <span class="info-icon">📍</span>
+                        <div class="info-content">
+                            <h4>Adresse</h4>
+                            <p>123 Avenue de la Tech<br>75001 Paris, France</p>
+                        </div>
+                    </div>
+                    <div class="contact-info-card">
+                        <span class="info-icon">📧</span>
+                        <div class="info-content">
+                            <h4>Email</h4>
+                            <p>contact@venteexpress.fr</p>
+                        </div>
+                    </div>
+                    <div class="contact-info-card">
+                        <span class="info-icon">📞</span>
+                        <div class="info-content">
+                            <h4>Téléphone</h4>
+                            <p>+33 1 23 45 67 89</p>
+                        </div>
+                    </div>
+                    <div class="contact-info-card">
+                        <span class="info-icon">🕐</span>
+                        <div class="info-content">
+                            <h4>Horaires</h4>
+                            <p>Lun-Ven : 9h-18h<br>Sam : 10h-16h</p>
+                        </div>
+                    </div>
+                </div>
+
+                <form class="contact-form reveal reveal-delay-1" id="contactForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="contactName">Nom complet</label>
+                            <input type="text" id="contactName" placeholder="Votre nom" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="contactEmail">Email</label>
+                            <input type="email" id="contactEmail" placeholder="votre@email.fr" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="contactSubject">Sujet</label>
+                        <input type="text" id="contactSubject" placeholder="Sujet de votre message" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="contactMessage">Message</label>
+                        <textarea id="contactMessage" placeholder="Votre message..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">
+                        ✉️ Envoyer le Message
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="footer-logo">⚡ VenteExpress</div>
+                    <p class="footer-desc">
+                        Votre destination de confiance pour les accessoires tech premium. 
+                        Qualité, rapidité et satisfaction garantie depuis 2023.
+                    </p>
+                    <div class="footer-social">
+                        <a href="#" aria-label="Facebook">📘</a>
+                        <a href="#" aria-label="Instagram">📷</a>
+                        <a href="#" aria-label="Twitter">🐦</a>
+                        <a href="#" aria-label="YouTube">🎬</a>
+                    </div>
+                </div>
+
+                <div class="footer-column">
+                    <h4>Boutique</h4>
+                    <a href="#produits">Tous les Produits</a>
+                    <a href="#categories">Catégories</a>
+                    <a href="#promotions">Promotions</a>
+                    <a href="#">Nouveautés</a>
+                    <a href="#">Meilleures Ventes</a>
+                </div>
+
+                <div class="footer-column">
+                    <h4>Aide</h4>
+                    <a href="#">FAQ</a>
+                    <a href="#">Livraison</a>
+                    <a href="#">Retours & Échanges</a>
+                    <a href="#">Guide des Tailles</a>
+                    <a href="#contact">Nous Contacter</a>
+                </div>
+
+                <div class="footer-column">
+                    <h4>Légal</h4>
+                    <a href="#">Mentions Légales</a>
+                    <a href="#">CGV</a>
+                    <a href="#">Politique de Confidentialité</a>
+                    <a href="#">Cookies</a>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>© 2026 VenteExpress — Tous droits réservés</p>
+                <div class="payment-methods">
+                    💳 🏦 📱
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ========== CART SIDEBAR ========== -->
+    <div class="cart-overlay" id="cartOverlay"></div>
+    <aside class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h2>🛒 Mon Panier (<span id="cartCount">0</span>)</h2>
+            <button class="cart-close" id="cartClose" aria-label="Fermer le panier">✕</button>
+        </div>
+
+        <div class="cart-items" id="cartItems">
+            <div class="cart-empty" id="cartEmpty">
+                <div class="empty-icon">🛒</div>
+                <p>Votre panier est vide</p>
+                <a href="#produits" class="btn btn-secondary btn-sm" id="cartShopBtn">Découvrir nos produits</a>
+            </div>
+        </div>
+
+        <div class="cart-footer" id="cartFooter" style="display: none;">
+            <div class="cart-subtotal">
+                <span>Sous-total</span>
+                <span id="cartSubtotal">0,00€</span>
+            </div>
+            <div class="cart-subtotal">
+                <span>Livraison</span>
+                <span id="cartShipping">Gratuite</span>
+            </div>
+            <div class="cart-total">
+                <span>Total</span>
+                <span class="total-amount" id="cartTotal">0,00€</span>
+            </div>
+            <button class="btn btn-primary cart-checkout-btn" id="checkoutBtn">
+                Passer la Commande →
+            </button>
+        </div>
+    </aside>
+
+    <!-- ========== BACK TO TOP ========== -->
+    <button class="back-to-top" id="backToTop" aria-label="Retour en haut">↑</button>
+
+    <!-- ========== TOAST CONTAINER ========== -->
+    <div class="toast-container" id="toastContainer"></div>
+
+    <!-- ========== SCRIPTS ========== -->
+    <script src="script.js"></script>
+
+</body>
+</html>
